@@ -31,7 +31,7 @@ func _can_handle(object: Object) -> bool:
 	return false
 
 
-func _parse_category(object: Object, category: String):
+func _parse_category(_object: Object, category: String):
 	if category != "grass.gd":
 		return
 	var hbox = HBoxContainer.new()

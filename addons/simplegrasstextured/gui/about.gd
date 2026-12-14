@@ -62,6 +62,7 @@ func _set_icon_button(container: Container, icon: String, gui_h: int, icon_size:
 	t_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	t_rect.texture = ImageTexture.create_from_image(image)
 	t_rect.custom_minimum_size.x = gui_h
+	t_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	container.add_child(t_rect)
 	container.move_child(t_rect, 0)
 

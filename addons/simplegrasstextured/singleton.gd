@@ -44,21 +44,21 @@ var _label_names_debug : Label = null
 var _label_datas_debug : Label = null
 var _timer_debug : Timer = null
 
-@onready var _height_view := $HeightMapView as SubViewport
-@onready var _height_cam := $HeightMapView/Camera as Camera3D
-@onready var _dist_view := $DistanceView as SubViewport
-@onready var _dist_cam := $DistanceView/Camera as Camera3D
-@onready var _dist_mesh := $DistanceView/Camera/Mesh as MeshInstance3D
-@onready var _motion1_view := $Motion1 as SubViewport
-@onready var _motion1_rect := $Motion1/Motion1Rect as ColorRect
-@onready var _motion2_view := $Motion2 as SubViewport
-@onready var _motion2_rect := $Motion2/Motion2Rect as ColorRect
-@onready var _normal_view := $Normal as SubViewport
-@onready var _normal_rect := $Normal/NormalRect as ColorRect
-@onready var _blur1_view := $Blur1 as SubViewport
-@onready var _blur1_rect := $Blur1/Blur1Rect as ColorRect
-@onready var _blur2_view := $Blur2 as SubViewport
-@onready var _blur2_rect := $Blur2/Blur2Rect as ColorRect
+@onready var _height_view: SubViewport = $HeightMapView
+@onready var _height_cam: Camera3D = $HeightMapView/Camera
+@onready var _dist_view: SubViewport = $DistanceView
+@onready var _dist_cam: Camera3D = $DistanceView/Camera
+@onready var _dist_mesh: MeshInstance3D = $DistanceView/Camera/Mesh
+@onready var _motion1_view: SubViewport = $Motion1
+@onready var _motion1_rect: ColorRect = $Motion1/Motion1Rect
+@onready var _motion2_view: SubViewport = $Motion2
+@onready var _motion2_rect: ColorRect = $Motion2/Motion2Rect
+@onready var _normal_view: SubViewport = $Normal
+@onready var _normal_rect: ColorRect = $Normal/NormalRect
+@onready var _blur1_view: SubViewport = $Blur1
+@onready var _blur1_rect: ColorRect = $Blur1/Blur1Rect
+@onready var _blur2_view: SubViewport = $Blur2
+@onready var _blur2_rect: ColorRect = $Blur2/Blur2Rect
 
 
 func _ready() -> void:
